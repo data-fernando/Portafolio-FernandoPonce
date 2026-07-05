@@ -79,6 +79,16 @@ const proyectos = [
     imgSrc: "assets/img/PortafolioReal/sentimientos.png",
     linkGithub: "#",
     mostrar: false
+  },
+  {
+    nombre: "Atrapar Limones",
+    tipo: "Desarrollo",
+    fecha: "2024-01-15",
+    descripcion: "Juego interactivo desarrollado con JavaScript donde el jugador debe atrapar limones que caen del cielo. Incluye sistema de puntaje, vidas y récord.",
+    compania: "Proyecto Personal",
+    imgSrc: "assets/img/PortafolioReal/juegoJavascript_limones.png",
+    linkGithub: "assets/portfoliospage/02limones/limones.html",
+    mostrar: true
   }
 ];
 
