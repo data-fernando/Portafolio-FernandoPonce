@@ -13,7 +13,7 @@ proyectos.forEach((proyecto, index) => {
     } else if (proyecto.tipo.includes("Automatización") || proyecto.tipo.includes("Automatizacion")) {
       filtroClase = "filter-automatizacion";
     } else {
-      filtroClase = "filter-app"; // clase por defecto
+      filtroClase = "filter-other";
     }
 
     // Crear el bloque HTML
@@ -21,18 +21,13 @@ proyectos.forEach((proyecto, index) => {
     item.className = `col-lg-4 col-md-6 portfolio-item isotope-item ${filtroClase}`;
 
     item.innerHTML = `
-      <div class="portfolio-content h-100">
+      <a href="portfolio-details.html?proyecto=${index}" class="portfolio-content h-100">
         <img src="${proyecto.imgSrc}" class="img-fluid" alt="${proyecto.nombre}">
         <div class="portfolio-info">
           <h4>${proyecto.nombre}</h4>
           <p>${proyecto.tipo} - ${proyecto.compania}</p>
-          <a href="${proyecto.imgSrc}" title="${proyecto.nombre}" data-gallery="portfolio-gallery-app"
-            class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-          <a href="portfolio-details.html?proyecto=${index}" title="Más Detalles" class="details-link">
-            <i class="bi bi-link-45deg"></i>
-          </a>
         </div>
-      </div>
+      </a>
     `;
 
     container.appendChild(item);

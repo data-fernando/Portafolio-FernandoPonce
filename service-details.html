@@ -1,16 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Service Details - iPortfolio Bootstrap Template</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Detalle Servicios - Fernando Ponce</title>
+  <meta content="Detalles de los servicios de Fernando Ponce" name="description">
+  <meta content="servicios, desarrollo web, automatizacion, analisis de datos, GIS, machine learning" name="keywords">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Translate -->
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'es',
+        autoDisplay: false
+      }, 'google_translate_dummy');
+    }
+  </script>
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -26,14 +37,6 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body class="service-details-page">
@@ -42,48 +45,28 @@
     <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="assets/img/foto1.jpg" alt="Fernando Ponce" class="img-fluid rounded-circle">
     </div>
 
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/logo.png" alt=""> -->
-      <h1 class="sitename">Alex Smith</h1>
+      <h1 class="sitename">Fernando Ponce</h1>
     </a>
 
     <div class="social-links text-center">
       <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-      <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-      <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-      <a href="#" class="google-plus"><i class="bi bi-skype"></i></a>
+      <a href="#" class="github"><i class="bi bi-github"></i></a>
       <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      <a href="#" class="discord"><i class="bi bi-discord"></i></a>
     </div>
 
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="#hero"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
-        <li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-          <ul>
-            <li><a href="#">Dropdown 1</a></li>
-            <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-              <ul>
-                <li><a href="#">Deep Dropdown 1</a></li>
-                <li><a href="#">Deep Dropdown 2</a></li>
-                <li><a href="#">Deep Dropdown 3</a></li>
-                <li><a href="#">Deep Dropdown 4</a></li>
-                <li><a href="#">Deep Dropdown 5</a></li>
-              </ul>
-            </li>
-            <li><a href="#">Dropdown 2</a></li>
-            <li><a href="#">Dropdown 3</a></li>
-            <li><a href="#">Dropdown 4</a></li>
-          </ul>
-        </li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i> Inicio</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> Acerca de mí</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resumen</a></li>
+        <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portafolio</a></li>
+        <li><a href="index.html#services" class="active"><i class="bi bi-hdd-stack navicon"></i> Servicios</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contacto</a></li>
       </ul>
     </nav>
 
@@ -98,7 +81,8 @@
         <nav class="breadcrumbs">
           <ol>
             <li><a href="index.html">Inicio</a></li>
-            <li class="current">Detalles del Servicio</li>
+            <li><a href="index.html#services">Servicios</a></li>
+            <li class="current">Detalle</li>
           </ol>
         </nav>
       </div>
@@ -113,57 +97,37 @@
 
           <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100" id="serviciosLista">
             <div class="services-list">
-              <!-- aqui que aparezca la lista (solo el nombre) dinamica de los servicios -->
-
-              
-
+              <!-- Lista dinámica de servicios -->
             </div>
 
-            <h4>Servicios que ofrezco </h4>
+            <h4>Servicios que ofrezco</h4>
             <p>Dentro de mi experiencia ofrezco los servicios que puedo cumplir exitosamente</p>
-            <img src="assets/img/services.jpg" alt="" class="img-fluid services-img">
-          </div>
 
+            <div class="portfolio-carousel">
+              <button type="button" class="carousel-btn" id="btnPrev"><i class="bi bi-chevron-left"></i></button>
+              <img src="assets/servicesimgs/web dev.jpg" alt="Servicio" class="img-fluid services-img" id="imgServicioSidebar">
+              <button type="button" class="carousel-btn" id="btnNext"><i class="bi bi-chevron-right"></i></button>
+            </div>
+          </div>
 
           <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200" id="contenedorDescripcionServicio">
-            
-            <h3 id="tituloServicio"> titulo del servicio dinamico</h3>
-            <p id="servicioDescripcion">
-              Descripcion servicio item
-            </p>
-            <ul id="contenedorTareasServicio">
-              <li><i class="bi bi-check-circle" id="tareasServicio" ></i> <span>esta es una tarea del Servicio</span></li>
-              
-            </ul>
+            <h3 id="tituloServicio">-</h3>
+            <p id="servicioDescripcion">-</p>
+            <ul id="contenedorTareasServicio"></ul>
             <h4>Softwares</h4>
-            
-            <p>
-
-               <ul id="contenedorSoftwareServicio">
-              <li><i class="bi bi-check-circle" id="softwaresServicio" ></i> <span>esta es un Software del Servicio</span></li>
-              
-              </ul>
-
-            </p>
-
-            <h4>Frameworks o librerias</h4>
-
-            <p class="FrameworksOLibreria_lenguaje" id="listadoFrameworks">
-                    <!-- AGRegar los frameworks  del sercicio-->
-            </p>
-
-             <h4>Lenguajes</h4>
-
-            <p class="FrameworksOLibreria_lenguaje" id="listadolenguajes">
-                    <!-- AGRegar los Lenguajes  del sercicio-->
-            </p>
+            <ul id="contenedorSoftwareServicio"></ul>
+            <h4>Frameworks o librerías</h4>
+            <p class="FrameworksOLibreria_lenguaje" id="listadoFrameworks"></p>
+            <h4>Lenguajes</h4>
+            <p class="FrameworksOLibreria_lenguaje" id="listadolenguajes"></p>
             <h4>Link de portafolio del servicio</h4>
-              <p>
-                <a href="#" id="linkPortafolioServivio"></a>
-              </p>
-
+            <p><a href="#" id="linkPortafolioServivio">-</a></p>
           </div>
 
+        </div>
+
+        <div class="text-end mt-4">
+          <a href="index.html#services" class="btn-volver"><i class="bi bi-arrow-left"></i> Volver a Servicios</a>
         </div>
 
       </div>
@@ -171,26 +135,49 @@
       <script src="assets/js/servicios.js"></script>
       <script src="assets/js/mostrarDetallesServicios.js"></script>
 
-
     </section><!-- /Service Details Section -->
 
   </main>
 
   <footer id="footer" class="footer position-relative light-background">
-
     <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> Distributed by <a href="https://themewagon.com">ThemeWagon</a>
+      <div class="footer-content row gy-4">
+        <div class="col-lg-4 text-center text-lg-start">
+          <div class="copyright">
+            <p>© <span>Copyright</span> <strong class="px-1 sitename">Fernando Ponce</strong> | Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a></p>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center">
+          <div class="custom-translate">
+            <button type="button" class="translate-btn" id="translateBtn">
+              <i class="bi bi-globe2"></i>
+              <span>Idioma</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="translate-dropdown" id="translateDropdown">
+              <a href="#" data-lang="es"><span class="flag-icon">🇪🇸</span> Español</a>
+              <a href="#" data-lang="en"><span class="flag-icon">🇺🇸</span> English</a>
+              <a href="#" data-lang="pt"><span class="flag-icon">🇧🇷</span> Português</a>
+              <a href="#" data-lang="fr"><span class="flag-icon">🇫🇷</span> Français</a>
+              <a href="#" data-lang="de"><span class="flag-icon">🇩🇪</span> Deutsch</a>
+              <a href="#" data-lang="it"><span class="flag-icon">🇮🇹</span> Italiano</a>
+              <a href="#" data-lang="zh-CN"><span class="flag-icon">🇨🇳</span> 中文</a>
+              <a href="#" data-lang="ja"><span class="flag-icon">🇯🇵</span> 日本語</a>
+              <a href="#" data-lang="ko"><span class="flag-icon">🇰🇷</span> 한국어</a>
+            </div>
+            <div id="google_translate_dummy" style="display:none;"></div>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center text-lg-end">
+          <div class="footer-social">
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-github"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-discord"></i></a>
+          </div>
+        </div>
       </div>
     </div>
-
   </footer>
 
   <!-- Scroll Top -->
@@ -213,6 +200,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/translate.js"></script>
 
 </body>
 

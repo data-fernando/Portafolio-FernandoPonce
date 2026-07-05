@@ -1,16 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Detalle Portafolio Fernando Ponce</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Detalle Portafolio - Fernando Ponce</title>
+  <meta content="Detalles del proyecto del portafolio de Fernando Ponce" name="description">
+  <meta content="portafolio, proyectos, desarrollo, analisis de datos, GIS" name="keywords">
 
   <!-- Favicons -->
-  <link href="assets/img/foto1.jpg" rel="icon">
+  <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Translate -->
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'es',
+        autoDisplay: false
+      }, 'google_translate_dummy');
+    }
+  </script>
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -26,14 +37,6 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body class="portfolio-details-page">
@@ -42,48 +45,28 @@
     <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="assets/img/foto1.jpg" alt="Fernando Ponce" class="img-fluid rounded-circle">
     </div>
 
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/logo.png" alt=""> -->
-      <h1 class="sitename">Alex Smith</h1>
+      <h1 class="sitename">Fernando Ponce</h1>
     </a>
 
     <div class="social-links text-center">
       <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-      <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-      <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-      <a href="#" class="google-plus"><i class="bi bi-skype"></i></a>
+      <a href="#" class="github"><i class="bi bi-github"></i></a>
       <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      <a href="#" class="discord"><i class="bi bi-discord"></i></a>
     </div>
 
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="#hero"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
-        <li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-          <ul>
-            <li><a href="#">Dropdown 1</a></li>
-            <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-              <ul>
-                <li><a href="#">Deep Dropdown 1</a></li>
-                <li><a href="#">Deep Dropdown 2</a></li>
-                <li><a href="#">Deep Dropdown 3</a></li>
-                <li><a href="#">Deep Dropdown 4</a></li>
-                <li><a href="#">Deep Dropdown 5</a></li>
-              </ul>
-            </li>
-            <li><a href="#">Dropdown 2</a></li>
-            <li><a href="#">Dropdown 3</a></li>
-            <li><a href="#">Dropdown 4</a></li>
-          </ul>
-        </li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i> Inicio</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> Acerca de mí</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resumen</a></li>
+        <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Portafolio</a></li>
+        <li><a href="index.html#services"><i class="bi bi-hdd-stack navicon"></i> Servicios</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contacto</a></li>
       </ul>
     </nav>
 
@@ -98,93 +81,115 @@
         <nav class="breadcrumbs">
           <ol>
             <li><a href="index.html">Inicio</a></li>
-            <li class="current">Detalles Portafolio</li>
+            <li><a href="index.html#portfolio">Portafolio</a></li>
+            <li class="current">Detalles</li>
           </ol>
         </nav>
       </div>
     </div><!-- End Page Title -->
-
-
 
     <!-- Portfolio Details Section -->
     <section id="portfolio-details" class="portfolio-details section">
 
       <script src="assets/js/proyectos.js"></script>
 
+      <div class="container" id="contenedorGeneral">
 
-        <div class="container" data-aos="fade-up" data-aos-delay="100">
-            <div class="row gy-4">
-              <div class="col-lg-8">
-                <div class="portfolio-details-slider swiper init-swiper">
-                    <script type="application/json" class="swiper-config">
-                {
-                  "loop": true,
-                  "speed": 600,
-                  "autoplay": {
-                    "delay": 5000
-                  },
-                  "slidesPerView": "auto",
-                  "pagination": {
-                    "el": ".swiper-pagination",
-                    "type": "bullets",
-                    "clickable": true
-                  }
-                }
-              </script>
+        <div class="row gy-4">
 
-                  <div class="swiper-wrapper align-items-center">
-                    <div class="swiper-slide">
-                        <img src="assets/img/portfolio/app-1.jpg" alt="">
-                    </div>
-
-                  </div>
-                  <div class="swiper-pagination"></div>
-
-
-                </div>
-
-              </div>
-              <div class="col-lg-4">
-                  <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-                      <h3>Información del Proyecto</h3>
-                      <ul>
-
-                      </ul>
-
-                  </div>
-                <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-                        <h2> </h2>
-                        <p></p>
-
-                </div>
-
-              </div>
-
+          <!-- Side menu: Lista de proyectos -->
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100" id="proyectosLista">
+            <div class="services-list" id="proyectosSidebar">
+              <!-- Lista dinámica de proyectos -->
             </div>
+
+            <h4>Mis Proyectos</h4>
+            <p>Selecciona un proyecto para ver sus detalles completos</p>
+
+            <div class="portfolio-carousel">
+              <button type="button" class="carousel-btn" id="btnPrev"><i class="bi bi-chevron-left"></i></button>
+              <img src="assets/img/portfolio/app-1.jpg" alt="Portafolio" class="img-fluid services-img" id="imgProyectoSidebar">
+              <button type="button" class="carousel-btn" id="btnNext"><i class="bi bi-chevron-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Detalle del proyecto -->
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200" id="contenedorDetalleProyecto">
+
+            <div class="portfolio-info">
+              <h3>Información del Proyecto</h3>
+              <ul id="portfolioInfoList">
+                <li><strong>Categoría</strong>: <span id="infoCategoria">-</span></li>
+                <li><strong>Cliente</strong>: <span id="infoCliente">-</span></li>
+                <li><strong>Fecha</strong>: <span id="infoFecha">-</span></li>
+                <li><strong>Enlace</strong>: <span id="infoEnlace">-</span></li>
+              </ul>
+            </div>
+
+            <div class="portfolio-description mt-3">
+              <h2 id="portfolioTitle">-</h2>
+              <p id="portfolioDesc">-</p>
+            </div>
+
+            <div class="d-flex justify-content-end mt-3">
+              <a href="#" class="btn btn-outline-secondary me-2" id="btnGithub" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+            </div>
+
+          </div>
+
         </div>
 
-      <script src="assets/js/mostrarDetallesProyectos.js"></script>
+        <div class="text-end mt-4">
+          <a href="index.html#portfolio" class="btn-volver"><i class="bi bi-arrow-left"></i> Volver al Portafolio</a>
+        </div>
 
+      </div>
+
+      <script src="assets/js/mostrarDetallesProyectos.js"></script>
 
     </section><!-- /Portfolio Details Section -->
 
   </main>
 
   <footer id="footer" class="footer position-relative light-background">
-
     <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> Distributed by <a href="https://themewagon.com">ThemeWagon</a>
+      <div class="footer-content row gy-4">
+        <div class="col-lg-4 text-center text-lg-start">
+          <div class="copyright">
+            <p>© <span>Copyright</span> <strong class="px-1 sitename">Fernando Ponce</strong> | Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a></p>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center">
+          <div class="custom-translate">
+            <button type="button" class="translate-btn" id="translateBtn">
+              <i class="bi bi-globe2"></i>
+              <span>Idioma</span>
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="translate-dropdown" id="translateDropdown">
+              <a href="#" data-lang="es"><span class="flag-icon">🇪🇸</span> Español</a>
+              <a href="#" data-lang="en"><span class="flag-icon">🇺🇸</span> English</a>
+              <a href="#" data-lang="pt"><span class="flag-icon">🇧🇷</span> Português</a>
+              <a href="#" data-lang="fr"><span class="flag-icon">🇫🇷</span> Français</a>
+              <a href="#" data-lang="de"><span class="flag-icon">🇩🇪</span> Deutsch</a>
+              <a href="#" data-lang="it"><span class="flag-icon">🇮🇹</span> Italiano</a>
+              <a href="#" data-lang="zh-CN"><span class="flag-icon">🇨🇳</span> 中文</a>
+              <a href="#" data-lang="ja"><span class="flag-icon">🇯🇵</span> 日本語</a>
+              <a href="#" data-lang="ko"><span class="flag-icon">🇰🇷</span> 한국어</a>
+            </div>
+            <div id="google_translate_dummy" style="display:none;"></div>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center text-lg-end">
+          <div class="footer-social">
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-github"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-discord"></i></a>
+          </div>
+        </div>
       </div>
     </div>
-
   </footer>
 
   <!-- Scroll Top -->
@@ -207,6 +212,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/translate.js"></script>
 
 </body>
 

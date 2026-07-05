@@ -26,7 +26,7 @@ const proyectos = [
     fecha: "2022-11-05",
     descripcion:"",
     compania: "Empresa Local",
-    imgSrc: "assets/PortafolioReal/inventario.png",
+    imgSrc: "assets/img/PortafolioReal/inventario.png",
     linkGithub: "#",
     mostrar: true
   },
@@ -36,7 +36,7 @@ const proyectos = [
     fecha: "2023-01-20",
     descripcion:"",
     compania: "Freelance",
-    imgSrc: "assets/PortafolioReal/clientes.png",
+    imgSrc: "assets/img/PortafolioReal/clientes.png",
     linkGithub: "#",
     mostrar: false
   },
@@ -46,7 +46,7 @@ const proyectos = [
     fecha: "2023-03-12",
     descripcion:"",
     compania: "Consultora XYZ",
-    imgSrc: "assets/PortafolioReal/prediccion.png",
+    imgSrc: "assets/img/PortafolioReal/prediccion.png",
     linkGithub: "#",
     mostrar: false
   },
@@ -56,7 +56,7 @@ const proyectos = [
     fecha: "2022-09-30",
     descripcion:"",
     compania: "Proyecto Personal",
-    imgSrc: "assets/PortafolioReal/portafolio.png",
+    imgSrc: "assets/img/PortafolioReal/portafolio.png",
     linkGithub: "#",
     mostrar: false
   },
@@ -66,7 +66,7 @@ const proyectos = [
     fecha: "2023-05-01",
     descripcion:"",
     compania: "Fiverr Freelance",
-    imgSrc: "assets/PortafolioReal/reportes.png",
+    imgSrc: "assets/img/PortafolioReal/reportes.png",
     linkGithub: "#",
     mostrar: false
   },
@@ -76,7 +76,7 @@ const proyectos = [
     fecha: "2023-07-18",
     descripcion:"",
     compania: "Startup AI",
-    imgSrc: "assets/PortafolioReal/sentimientos.png",
+    imgSrc: "assets/img/PortafolioReal/sentimientos.png",
     linkGithub: "#",
     mostrar: false
   }

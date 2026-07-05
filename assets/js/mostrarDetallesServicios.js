@@ -1,4 +1,3 @@
-// Asegúrate de que const servicios esté definido antes de este script
 document.addEventListener("DOMContentLoaded", () => {
   const listaContainer = document.querySelector(".services-list");
   const tituloEl = document.getElementById("tituloServicio");
@@ -8,21 +7,47 @@ document.addEventListener("DOMContentLoaded", () => {
   const frameworksEl = document.getElementById("listadoFrameworks");
   const lenguajesEl = document.getElementById("listadolenguajes");
   const linkPortafolio = document.getElementById("linkPortafolioServivio");
+  const imgSidebar = document.getElementById("imgServicioSidebar");
+  const btnPrev = document.getElementById("btnPrev");
+  const btnNext = document.getElementById("btnNext");
+
+  if (typeof servicios === "undefined") return;
 
   const visibles = servicios.filter(s => s.mostrar);
 
+  // Leer parámetro de la URL
+  const urlParams = new URLSearchParams(window.location.search);
+  const servicioParam = parseInt(urlParams.get("servicio"), 10);
+
+  // Determinar índice inicial
+  let indiceInicial = 0;
+  if (!isNaN(servicioParam) && servicioParam >= 0 && servicioParam < visibles.length) {
+    indiceInicial = servicioParam;
+  }
+
   visibles.forEach((servicio, idx) => {
     const a = document.createElement("a");
-    a.href = "#";
+    a.href = `service-details.html?servicio=${idx}`;
     a.textContent = servicio.nombreServicio;
     a.dataset.index = idx;
-    if (idx === 0) a.classList.add("active");
+    if (idx === indiceInicial) a.classList.add("active");
     listaContainer.appendChild(a);
   });
+
+  var indiceActual = indiceInicial;
 
   function renderServicio(idx) {
     const s = visibles[idx];
     if (!s) return;
+    indiceActual = idx;
+
+    // Actualizar URL sin recargar
+    const newUrl = "service-details.html?servicio=" + idx;
+    window.history.pushState({ servicio: idx }, "", newUrl);
+
+    // Imagen sidebar
+    if (imgSidebar && s.imgSrc) imgSidebar.src = s.imgSrc;
+
     tituloEl.textContent = s.nombreServicio;
     descripcionEl.textContent = s.descripcion || "Sin descripción disponible.";
 
@@ -70,17 +95,49 @@ document.addEventListener("DOMContentLoaded", () => {
         linkPortafolio.setAttribute("rel", "noopener noreferrer");
       }
     }
+
+    // Actualizar active en sidebar
+    listaContainer.querySelectorAll("a").forEach(node => node.classList.remove("active"));
+    const activeLink = listaContainer.querySelector(`a[data-index="${idx}"]`);
+    if (activeLink) activeLink.classList.add("active");
   }
 
-  renderServicio(0);
+  renderServicio(indiceInicial);
 
+  // Click en sidebar
   listaContainer.addEventListener("click", (ev) => {
     const a = ev.target.closest("a");
     if (!a) return;
     ev.preventDefault();
-    listaContainer.querySelectorAll("a").forEach(node => node.classList.remove("active"));
-    a.classList.add("active");
     const index = Number(a.dataset.index);
     renderServicio(index);
+  });
+
+  // Carousel buttons
+  function navegarCarousel(direccion) {
+    var nuevoIndice = indiceActual + direccion;
+    if (nuevoIndice < 0) nuevoIndice = visibles.length - 1;
+    if (nuevoIndice >= visibles.length) nuevoIndice = 0;
+    indiceActual = nuevoIndice;
+    renderServicio(indiceActual);
+  }
+
+  if (btnPrev) {
+    btnPrev.addEventListener("click", function () {
+      navegarCarousel(-1);
+    });
+  }
+
+  if (btnNext) {
+    btnNext.addEventListener("click", function () {
+      navegarCarousel(1);
+    });
+  }
+
+  // Navegar con botones del navegador
+  window.addEventListener("popstate", function (e) {
+    if (e.state && typeof e.state.servicio !== "undefined") {
+      renderServicio(e.state.servicio);
+    }
   });
 });

@@ -6,7 +6,7 @@ const servicios = [
     softwares: ["Visual Studio Code", "Git", "Figma", "DevTools"],
     lenguajes: ["HTML", "CSS", "JavaScript", "Python","C#"],
     frameworks: ["NodeJS", "Angular", "Redwood JS", "FastAPI"],
-    icono:"",
+    imgSrc: "assets/servicesimgs/web dev.jpg",
     repositorio:"#",
     mostrar: true
   },
@@ -18,7 +18,7 @@ const servicios = [
     softwares: ["Zapier", "n8n"],
     lenguajes: ["Python", "JavaScript", "Bash"],
     frameworks: ["Prefect", "Apache Airflow", "NodeJS"],
-    icono:"",
+    imgSrc: "assets/servicesimgs/automatization.webp",
     repositorio:"#",
     mostrar: true
   },
@@ -30,7 +30,7 @@ const servicios = [
     softwares: ["Jupyter", "Google Colab", "Power BI", "Tableau", "Pandas"],
     lenguajes: ["Python", "SQL", "R"],
     frameworks: ["scikit-learn", "pandas", "matplotlib", "seaborn"],
-    icono:"",
+    imgSrc: "assets/servicesimgs/data analalysis.png",
     repositorio:"#",
     mostrar: true
   },
@@ -42,7 +42,7 @@ const servicios = [
     softwares: ["TensorBoard", "MLflow", "Docker", "Jupyter"],
     lenguajes: ["Python"],
     frameworks: ["TensorFlow", "PyTorch", "scikit-learn"],
-    icono:"",
+    imgSrc: "assets/servicesimgs/mlearning.jpg",
     repositorio:"#",
     mostrar: true
   },
@@ -54,7 +54,19 @@ const servicios = [
     softwares: ["QGIS", "GDAL", "PostGIS"],
     lenguajes: ["Python", "SQL"],
     frameworks: ["GeoPandas", "ArcPy"],
-    icono:"",
+    imgSrc: "assets/servicesimgs/qgis analysis.jpeg",
+    repositorio:"#",
+    mostrar: true
+  },
+
+  {
+    nombreServicio: "Desarrollo de Juegos con Godot",
+    descripcion: "Diseño y desarrollo de videojuegos 2D y 3D usando el motor Godot; programación de gameplay, mecánicas, físicas e integración de assets.",
+    tareas: ["diseño de gameplay", "programación de mecánicas", "animación y física", "integración de assets", "exportación multiplataforma"],
+    softwares: ["Godot Engine", "Aseprite", "Blender", "Git"],
+    lenguajes: ["GDScript", "C#", "C++"],
+    frameworks: ["Godot 4"],
+    imgSrc: "assets/servicesimgs/gamedevelop gotot.png",
     repositorio:"#",
     mostrar: true
   }
